@@ -1,0 +1,98 @@
+# Ion Idea Dashboard Project
+
+## Overview
+
+This project is a full-stack dashboard application built using **FastAPI (backend)** and **React (frontend)**.
+It visualizes key modules from the ION system using interactive charts.
+
+---
+
+## Implemented Modules
+
+### 1. Admission – Media/Walkins
+
+* Displays admission sources (Instagram, Walk-in, Referral)
+* **Chart Type:** Bar Chart
+
+### 2. Exam Management – QP Bank Indicator
+
+* Shows availability of question papers
+* **Chart Type:** Half Doughnut (Gauge-style)
+
+### 3. Admission – Seat Matrix
+
+* Displays filled vs available seats
+* **Chart Type:** Pie Chart
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React, Chart.js
+* **Backend:** FastAPI
+* **Data:** Mock JSON APIs
+
+---
+
+## 📂 Project Structure
+
+```
+ION-dashboard
+│
+├── backend/
+│   └── main.py
+│
+├── admission-media-app/
+├── qp-indicator-app/
+├── seat-matrix-app/
+```
+
+---
+
+## 🔌 API Endpoints
+
+| Endpoint         | Description        |
+| ---------------- | ------------------ |
+| /api/admission/6 | Media/Walkins data |
+| /api/exam/9      | QP Bank Indicator  |
+| /api/admission/8 | Seat Matrix        |
+
+---
+
+## How to Run the Project
+
+### 1. Run Backend (FastAPI)
+
+```bash
+cd backend
+pip install fastapi uvicorn
+python -m uvicorn main:app --reload
+```
+👉 Backend runs on:
+http://127.0.0.1:8000
+
+---
+
+### 2. Run Frontend (React)
+
+Run each app separately:
+
+```bash
+cd admission-media-app
+npm install
+npm start
+```
+
+```bash
+cd qp-indicator-app
+npm install
+npm start
+```
+
+```bash
+cd seat-matrix-app
+npm install
+npm start
+```
+👉 Frontend runs on:
+http://localhost:3000
